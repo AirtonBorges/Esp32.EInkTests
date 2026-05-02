@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 4.7, "left": -5, "attrs": {} },
+    { "type": "board-epaper-2in9", "id": "epd1", "top": 48.6, "left": 196.08, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "epd1:GND", "esp:GND.1", "black", [ "h0" ] ],
+    [ "epd1:VCC", "esp:3V3", "red", [ "h-38.4", "v19.13" ] ],
+    [ "epd1:CLK", "esp:D18", "green", [ "h-96", "v-19.27" ] ],
+    [ "epd1:DIN", "esp:D23", "gold", [ "h-76.8", "v-105.67" ] ],
+    [ "epd1:CS", "esp:RX2", "blue", [ "h0" ] ],
+    [ "epd1:DC", "esp:D4", "white", [ "h-105.6", "v19.2" ] ],
+    [ "epd1:RST", "esp:D2", "red", [ "h-86.4", "v38.4" ] ],
+    [ "esp:D15", "epd1:BUSY", "black", [ "h66.9", "v-0.2" ] ]
+  ],
+  "dependencies": {}
+}
