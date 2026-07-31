@@ -1,0 +1,286 @@
+{
+  "themesVersion": 1,
+  "objID": "6666cd76-f969-5646-9e7b-e39d750cc7d9",
+  "settings": {
+    "objID": "e007d988-9fba-797d-72e9-efc33ca6d05c",
+    "general": {
+      "objID": "fd434352-2277-c4a8-e87e-e96cfcbf2305",
+      "projectVersion": "v3",
+      "projectType": "lvgl",
+      "lvglVersion": "8.4.0",
+      "extensions": [],
+      "imports": [],
+      "flowSupport": false,
+      "displayWidth": 200,
+      "displayHeight": 200,
+      "displayBorderRadius": 0,
+      "colorBpp": "16",
+      "bitmapColorFormat": "BGR",
+      "resourceFiles": [],
+      "hiddenWidgetLines": "dimmed",
+      "dimmedLinesOpacity": "20",
+      "embedBitmaps": true,
+      "embedFonts": true,
+      "cacheFonts": false
+    },
+    "build": {
+      "objID": "72794a43-a0fc-13c2-7eb5-67dd952141a4",
+      "configurations": [
+        {
+          "objID": "bba0546c-06b8-604d-c43e-ecf1963e7492",
+          "name": "Default"
+        }
+      ],
+      "files": [
+        {
+          "objID": "2a217cfa-7526-43d3-9e6e-3f5480ac533a",
+          "fileName": "screens.h",
+          "template": "#ifndef EEZ_LVGL_UI_SCREENS_H\r\n#define EEZ_LVGL_UI_SCREENS_H\r\n\r\n//${eez-studio LVGL_INCLUDE}\r\n\r\n#ifdef __cplusplus\r\nextern \"C\" {\r\n#endif\r\n\r\n//${eez-studio LVGL_SCREENS_DECL}\r\n//${eez-studio LVGL_SCREENS_DECL_EXT}\r\n\r\n#ifdef __cplusplus\r\n}\r\n#endif\r\n\r\n#endif /*EEZ_LVGL_UI_SCREENS_H*/"
+        },
+        {
+          "objID": "59aa803b-9337-45bd-b3df-39185dd111ab",
+          "fileName": "screens.c",
+          "template": "#include <string.h>\n\n#include \"screens.h\"\n#include \"images.h\"\n#include \"fonts.h\"\n#include \"actions.h\"\n#include \"vars.h\"\n#include \"styles.h\"\n#include \"ui.h\"\n\n//${eez-studio LVGL_SCREENS_DEF}\n//${eez-studio LVGL_SCREENS_DEF_EXT}"
+        },
+        {
+          "objID": "294148cd-7e85-4624-9e84-45c36ad29613",
+          "fileName": "actions.h",
+          "template": "#ifndef EEZ_LVGL_UI_EVENTS_H\r\n#define EEZ_LVGL_UI_EVENTS_H\r\n\r\n//${eez-studio LVGL_INCLUDE}\r\n\r\n#ifdef __cplusplus\r\nextern \"C\" {\r\n#endif\r\n\r\n//${eez-studio LVGL_ACTIONS_DECL}\r\n\r\n#ifdef __cplusplus\r\n}\r\n#endif\r\n\r\n#endif /*EEZ_LVGL_UI_EVENTS_H*/"
+        },
+        {
+          "objID": "24906c16-99f5-4046-b6be-5550c504d999",
+          "fileName": "vars.h",
+          "template": "#ifndef EEZ_LVGL_UI_VARS_H\r\n#define EEZ_LVGL_UI_VARS_H\r\n\r\n#include <stdint.h>\r\n#include <stdbool.h>\r\n\r\n#ifdef __cplusplus\r\nextern \"C\" {\r\n#endif\r\n\r\n// enum declarations\r\n\r\n//${eez-studio FLOW_ENUMS}\r\n\r\n// Flow global variables\r\n\r\n//${eez-studio FLOW_GLOBAL_VARIABLES_ENUM}\r\n\r\n// Native global variables\r\n\r\n//${eez-studio LVGL_VARS_DECL}\r\n\r\n#ifdef __cplusplus\r\n}\r\n#endif\r\n\r\n#endif /*EEZ_LVGL_UI_VARS_H*/"
+        },
+        {
+          "objID": "7111ff51-bbd1-4e8e-a194-0feb85c030b5",
+          "fileName": "structs.h",
+          "template": "#ifndef EEZ_LVGL_UI_STRUCTS_H\n#define EEZ_LVGL_UI_STRUCTS_H\n\n//${eez-studio EEZ_FOR_LVGL_CHECK}\n\n#if defined(EEZ_FOR_LVGL)\n\n#include <eez/flow/flow.h>\n#include <stdint.h>\n#include <stdbool.h>\n\n#include \"vars.h\"\n\nusing namespace eez;\n\n//${eez-studio FLOW_STRUCTS}\n\n//${eez-studio FLOW_STRUCT_VALUES}\n\n#endif\n\n#endif /*EEZ_LVGL_UI_STRUCTS_H*/\n"
+        },
+        {
+          "objID": "3bf2a545-c242-4855-a11d-75edc6df3e40",
+          "fileName": "images.h",
+          "template": "#ifndef EEZ_LVGL_UI_IMAGES_H\r\n#define EEZ_LVGL_UI_IMAGES_H\r\n\r\n//${eez-studio LVGL_INCLUDE}\r\n\r\n#ifdef __cplusplus\r\nextern \"C\" {\r\n#endif\r\n\r\n//${eez-studio LVGL_IMAGES_DECL}\r\n\r\n#ifdef __cplusplus\r\n}\r\n#endif\r\n\r\n#endif /*EEZ_LVGL_UI_IMAGES_H*/"
+        },
+        {
+          "objID": "23fa226c-e038-4d85-cfea-d4c0b32af3f9",
+          "fileName": "images.c",
+          "template": "#include \"images.h\"\n\n//${eez-studio LVGL_IMAGES_DEF}"
+        },
+        {
+          "objID": "4ddbc692-8a18-40bd-853c-b846ee0e9b6f",
+          "fileName": "fonts.h",
+          "template": "#ifndef EEZ_LVGL_UI_FONTS_H\r\n#define EEZ_LVGL_UI_FONTS_H\r\n\r\n//${eez-studio LVGL_INCLUDE}\r\n\r\n#ifdef __cplusplus\r\nextern \"C\" {\r\n#endif\r\n\r\n//${eez-studio LVGL_FONTS_DECL}\r\n\r\n#ifdef __cplusplus\r\n}\r\n#endif\r\n\r\n#endif /*EEZ_LVGL_UI_FONTS_H*/"
+        },
+        {
+          "objID": "ef0fef1c-b874-4d91-d19b-76e543502f0d",
+          "fileName": "styles.h",
+          "template": "#ifndef EEZ_LVGL_UI_STYLES_H\r\n#define EEZ_LVGL_UI_STYLES_H\r\n\r\n//${eez-studio LVGL_INCLUDE}\r\n\r\n#ifdef __cplusplus\r\nextern \"C\" {\r\n#endif\r\n\r\n//${eez-studio LVGL_STYLES_DECL}\r\n\r\n#ifdef __cplusplus\r\n}\r\n#endif\r\n\r\n#endif /*EEZ_LVGL_UI_STYLES_H*/"
+        },
+        {
+          "objID": "52f2c3e4-7ea0-42f1-c1b2-068bcb5cef97",
+          "fileName": "styles.c",
+          "template": "#include \"styles.h\"\n#include \"images.h\"\n#include \"fonts.h\"\n\n//${eez-studio LVGL_STYLES_DEF}\n"
+        },
+        {
+          "objID": "3aee4499-ce17-466a-be88-bbf41ff7f861",
+          "fileName": "ui.h",
+          "template": "#ifndef EEZ_LVGL_UI_GUI_H\n#define EEZ_LVGL_UI_GUI_H\n\n//${eez-studio LVGL_INCLUDE}\n\n//${eez-studio EEZ_FOR_LVGL_CHECK}\n\n#if defined(EEZ_FOR_LVGL)\n#include <eez/flow/lvgl_api.h>\n#endif\n\n#if !defined(EEZ_FOR_LVGL)\n#include \"screens.h\"\n#endif\n\n#ifdef __cplusplus\nextern \"C\" {\n#endif\n\n//${eez-studio GUI_ASSETS_DECL}\n\nvoid ui_init();\nvoid ui_tick();\n\n#if !defined(EEZ_FOR_LVGL)\nvoid loadScreen(enum ScreensEnum screenId);\n#endif\n\n#ifdef __cplusplus\n}\n#endif\n\n#endif // EEZ_LVGL_UI_GUI_H"
+        },
+        {
+          "objID": "fc47c668-6a59-47fa-fe5e-fe419b98ca2a",
+          "fileName": "ui.c",
+          "template": "#if defined(EEZ_FOR_LVGL)\n#include <eez/core/vars.h>\n#endif\n\n#include \"ui.h\"\n#include \"screens.h\"\n#include \"images.h\"\n#include \"actions.h\"\n#include \"vars.h\"\n\n//${eez-studio GUI_ASSETS_DEF}\n\n//${eez-studio LVGL_NATIVE_VARS_TABLE_DEF}\n\n//${eez-studio LVGL_ACTIONS_ARRAY_DEF}\n\n#if defined(EEZ_FOR_LVGL)\n\nvoid ui_init() {\n    eez_flow_init(assets, sizeof(assets), (lv_obj_t **)&objects, sizeof(objects), images, sizeof(images), actions);\n}\n\nvoid ui_tick() {\n    eez_flow_tick();\n    tick_screen(g_currentScreen);\n}\n\n#else\n\n#include <string.h>\n\nstatic int16_t currentScreen = -1;\n\nstatic lv_obj_t *getLvglObjectFromIndex(int32_t index) {\n    if (index == -1) {\n        return 0;\n    }\n    return ((lv_obj_t **)&objects)[index];\n}\n\nvoid loadScreen(enum ScreensEnum screenId) {\n    currentScreen = screenId - 1;\n    lv_obj_t *screen = getLvglObjectFromIndex(currentScreen);\n    lv_scr_load_anim(screen, LV_SCR_LOAD_ANIM_FADE_IN, 200, 0, false);\n}\n\nvoid ui_init() {\n    create_screens();\n//${eez-studio LVGL_LOAD_FIRST_SCREEN}\n}\n\nvoid ui_tick() {\n    tick_screen(currentScreen);\n}\n\n#endif\n"
+        }
+      ],
+      "destinationFolder": "..\\ui",
+      "separateFolderForImagesAndFonts": false,
+      "imageExportMode": "source",
+      "fontExportMode": "source",
+      "fileSystemPath": "",
+      "lvglInclude": "lvgl/lvgl.h",
+      "screensLifetimeSupport": false,
+      "useDockerDesktop": true,
+      "generateSourceCodeForEezFramework": false,
+      "compressFlowDefinition": false,
+      "executionQueueSize": 1000,
+      "expressionEvaluatorStackSize": 20
+    }
+  },
+  "variables": {
+    "objID": "c6c71e16-53e1-217f-d03b-cef56c6b037a",
+    "globalVariables": [],
+    "structures": [],
+    "enums": []
+  },
+  "actions": [],
+  "userPages": [
+    {
+      "objID": "4b40eba7-b31a-468a-b887-11dfd0b6637f",
+      "components": [
+        {
+          "objID": "f90b60d0-0665-1f2d-d7bb-8672ca4b6e2e",
+          "type": "LVGLScreenWidget",
+          "left": 0,
+          "top": 0,
+          "width": 800,
+          "height": 480,
+          "customInputs": [],
+          "customOutputs": [],
+          "style": {
+            "objID": "fb6a8ebf-ffb2-c572-e37b-06078605c72c",
+            "useStyle": "default",
+            "conditionalStyles": [],
+            "childStyles": []
+          },
+          "timeline": [],
+          "eventHandlers": [],
+          "leftUnit": "px",
+          "topUnit": "px",
+          "widthUnit": "px",
+          "heightUnit": "px",
+          "children": [
+            {
+              "objID": "6b272cb8-48b4-467f-c130-a1edc1f930b7",
+              "type": "LVGLLabelWidget",
+              "left": 29,
+              "top": 23,
+              "width": 153,
+              "height": 16,
+              "customInputs": [],
+              "customOutputs": [],
+              "style": {
+                "objID": "a9bf737e-205d-4003-aae9-0ca3b6710d43",
+                "useStyle": "default",
+                "conditionalStyles": [],
+                "childStyles": []
+              },
+              "timeline": [],
+              "eventHandlers": [],
+              "leftUnit": "px",
+              "topUnit": "px",
+              "widthUnit": "content",
+              "heightUnit": "content",
+              "children": [],
+              "widgetFlags": "CLICK_FOCUSABLE|GESTURE_BUBBLE|PRESS_LOCK|SCROLLABLE|SCROLL_CHAIN_HOR|SCROLL_CHAIN_VER|SCROLL_ELASTIC|SCROLL_MOMENTUM|SCROLL_WITH_ARROW|SNAPPABLE",
+              "hiddenFlagType": "literal",
+              "clickableFlagType": "literal",
+              "checkedStateType": "literal",
+              "disabledStateType": "literal",
+              "states": "",
+              "localStyles": {
+                "objID": "b70b99db-02c2-420a-cbdf-e6366dc84e67"
+              },
+              "groupIndex": 0,
+              "text": "Shrek",
+              "textType": "literal",
+              "longMode": "WRAP",
+              "recolor": false
+            },
+            {
+              "objID": "598b9a6f-729b-4169-8055-32999eaec5d7",
+              "type": "LVGLImageWidget",
+              "left": 56,
+              "top": 39,
+              "width": 100,
+              "height": 142,
+              "customInputs": [],
+              "customOutputs": [],
+              "style": {
+                "objID": "91373f7a-3639-44e5-a498-cf97e9821fcf",
+                "useStyle": "default",
+                "conditionalStyles": [],
+                "childStyles": []
+              },
+              "timeline": [],
+              "eventHandlers": [],
+              "leftUnit": "px",
+              "topUnit": "px",
+              "widthUnit": "content",
+              "heightUnit": "content",
+              "children": [],
+              "widgetFlags": "ADV_HITTEST|CLICK_FOCUSABLE|GESTURE_BUBBLE|PRESS_LOCK|SCROLLABLE|SCROLL_CHAIN_HOR|SCROLL_CHAIN_VER|SCROLL_ELASTIC|SCROLL_MOMENTUM|SCROLL_WITH_ARROW|SNAPPABLE",
+              "hiddenFlagType": "literal",
+              "clickableFlagType": "literal",
+              "flagScrollbarMode": "",
+              "flagScrollDirection": "",
+              "scrollSnapX": "",
+              "scrollSnapY": "",
+              "checkedStateType": "literal",
+              "disabledStateType": "literal",
+              "states": "",
+              "localStyles": {
+                "objID": "3ed14ee0-6a47-4d8e-df6b-20494a2a1236"
+              },
+              "group": "",
+              "groupIndex": 0,
+              "image": "shrek",
+              "setPivot": false,
+              "pivotX": 0,
+              "pivotY": 0,
+              "zoom": 256,
+              "angle": 0,
+              "innerAlign": "CENTER",
+              "sizeMode": "REAL",
+              "value": 0,
+              "valueType": "literal",
+              "previewValue": 0
+            }
+          ],
+          "widgetFlags": "CLICKABLE|PRESS_LOCK|CLICK_FOCUSABLE|GESTURE_BUBBLE|SNAPPABLE|SCROLLABLE|SCROLL_ELASTIC|SCROLL_MOMENTUM|SCROLL_CHAIN_HOR|SCROLL_CHAIN_VER",
+          "hiddenFlagType": "literal",
+          "clickableFlag": true,
+          "clickableFlagType": "literal",
+          "checkedStateType": "literal",
+          "disabledStateType": "literal",
+          "states": "",
+          "localStyles": {
+            "objID": "8eb86917-c831-b762-5685-8d01972e8a22"
+          },
+          "groupIndex": 0
+        }
+      ],
+      "connectionLines": [],
+      "localVariables": [],
+      "componentGroups": [],
+      "userProperties": [],
+      "name": "Main",
+      "left": 0,
+      "top": 0,
+      "width": 200,
+      "height": 200,
+      "createAtStart": true,
+      "deleteOnScreenUnload": false
+    }
+  ],
+  "userWidgets": [],
+  "lvglStyles": {
+    "objID": "a31bd004-35c5-b3fb-5c8b-78ea5c7693b8",
+    "styles": [],
+    "defaultStyles": {}
+  },
+  "lvglGroups": {
+    "objID": "f2f79c21-8769-ed90-c624-7405d4136ec9",
+    "groups": []
+  },
+  "fonts": [],
+  "bitmaps": [
+    {
+      "objID": "cbee3960-9d8a-4e01-f418-e7367680b0f2",
+      "name": "shrek",
+      "image": "data:image/jpg;base64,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",
+      "bpp": 41,
+      "alwaysBuild": false,
+      "lvglBinaryOutputFormat": 3,
+      "lvglDither": false
+    }
+  ],
+  "colors": [],
+  "themes": [
+    {
+      "objID": "ed882da1-8496-e314-059f-7473f6a898ba",
+      "name": "Default",
+      "colors": []
+    }
+  ]
+}
